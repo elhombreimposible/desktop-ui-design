@@ -103,6 +103,16 @@ La skill se activa automáticamente cuando pides tareas de interfaz de escritori
 - Diseñar argumentos o salida en texto de una herramienta CLI.
 - Refactorizar lógica de negocio o consultas de base de datos sin cambios en la interfaz gráfica.
 
+## Desarrollo asistido por inteligencia artificial
+
+Este proyecto se ha desarrollado con asistencia de inteligencia artificial, utilizando principalmente **OpenAI Codex y Google Antigravity** para la investigación, el diseño, la redacción, la implementación y la revisión de la skill.
+
+El desarrollo se ha realizado mediante un proceso iterativo de definición de requisitos, contraste de fuentes, revisión cruzada entre agentes y validación de resultados, bajo dirección y supervisión humana.
+
+Las decisiones de diseño, la selección de las recomendaciones incorporadas y la publicación del proyecto se han realizado bajo responsabilidad de su mantenedor.
+
+El uso de inteligencia artificial se reconoce expresamente por transparencia y no implica afiliación ni respaldo por parte de los proveedores de los modelos utilizados.
+
 ## Licencia
 
 Este proyecto se distribuye bajo la **Licencia MIT**. Consulta el archivo [LICENSE](LICENSE) para ver el texto completo.
